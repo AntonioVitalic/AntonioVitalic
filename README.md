@@ -2,7 +2,7 @@
 
 **Computer Science Engineer & Astronomer** from [Universidad de Chile](https://uchile.cl) ([FCFM](https://ingenieria.uchile.cl) - [DCC](https://www.dcc.uchile.cl)).
 
-Full Stack Developer at [Conergie](https://www.conergie.cl) | Diploma in Generative AI & Language Models from [CENIA](https://www.cenia.cl).
+Full Stack Developer | Diploma in Generative AI & Language Models from [CENIA](https://www.cenia.cl).
 
 ---
 
@@ -14,8 +14,10 @@ I hold a degree in Computer Science Engineering and a B.Sc. in Astronomy from Un
 
 ### Work Experience
 
-- **Full Stack Developer** @ [Conergie](https://www.conergie.cl) *(Mar 2026 - Present)*
-  - Building dev projects for an electric supply contract quoting platform.
+- **Full Stack Developer** @ [Conergie](https://www.conergie.cl) *(Mar 2026 - Nov 2026)*
+  - Worked on a web platform for quoting electricity supply contracts.
+  - Developed new features, improved user-facing views, reviewed pull requests, and performed QA.
+  - Implemented an AI prompt to automate document reading.
   - **Stack:** AWS Lambda, S3, PostgreSQL, Next.js, Tailwind CSS, Django Ninja, React, Vercel.
 
 - **Software Engineer** @ [CENIA](https://www.cenia.cl) *(Mar 2025 - Jul 2025)*
@@ -113,7 +115,7 @@ I hold a degree in Computer Science Engineering and a B.Sc. in Astronomy from Un
 ### Languages
 
 - **Spanish:** Native
-- **English:** Advanced (B2 — TOEFL ITP certified)
+- **English:** B2 (TOEFL ITP)
 
 ---
 

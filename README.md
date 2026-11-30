@@ -20,6 +20,8 @@ I hold a degree in Computer Science Engineering and a B.Sc. in Astronomy from Un
   - Implemented an AI prompt to automate document reading.
   - **Stack:** AWS Lambda, S3, PostgreSQL, Next.js, Tailwind CSS, Django Ninja, React, Vercel.
 
+- **Full Stack Consulting** @ Maquintel Robotic Services *(Feb 2026)*
+
 - **Software Engineer** @ [CENIA](https://www.cenia.cl) *(Mar 2025 - Jul 2025)*
   - Built a web platform for managing and optimizing man-hour assignments across CENIA projects.
   - Interactive dashboards for utilization tracking, weekly assignment confirmation, and automatic cost center deductions.

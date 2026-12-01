@@ -16,7 +16,7 @@ I hold a degree in Computer Science Engineering and a B.Sc. in Astronomy from Un
 
 - **Full Stack Developer** @ [Conergie](https://www.conergie.cl) *(Mar 2026 - Nov 2026)*
   - Worked on a web platform for quoting electricity supply contracts.
-  - Developed new features, improved user-facing views, reviewed pull requests, and performed QA.
+  - Developed new features and improved user-facing views.
   - Implemented an AI prompt to automate document reading.
   - **Stack:** AWS Lambda, S3, PostgreSQL, Next.js, Tailwind CSS, Django Ninja, React, Vercel.
 
